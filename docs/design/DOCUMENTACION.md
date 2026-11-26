@@ -170,7 +170,7 @@ El sistema de temas utiliza **CSS Custom Properties** (Variables CSS) definidas 
 4.  **Transiciones:** `transition: background-color 0.3s ease` para suavizar el cambio.
 
 ![Comparativa Modo Claro y Modo Oscuro](modooscuro.png)
-![Captura de pantalla versión Escritorio](scritorio.png)
+![Captura de pantalla versión Escritorio](escritorio.png)
 
 ***
 
